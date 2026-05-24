@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Kinetic",
+  "description": "A cinematic, high-end portfolio for Alexis Vance featuring futuristic digital craft, interactive narratives, and technical precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
